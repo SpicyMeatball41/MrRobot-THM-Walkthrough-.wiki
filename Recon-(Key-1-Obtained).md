@@ -10,7 +10,9 @@ I have actually seen the Mr. Robot show. Feels nice to see someone make an entir
 Let's try and find some hidden directories instead:
 ![image](https://github.com/user-attachments/assets/567de89a-7e06-4c44-acdc-48b6db8b69c5)
 According to gobuster, looks like there is a WordPress login page. And a...robots directory? Looks like a robots.txt file. Huh, how humorous. Anyways, navigating to this directory gives us the following information:
+
 ![image](https://github.com/user-attachments/assets/df55d9a1-8d43-4ba5-8be6-a6a595647789)
+
 A dictionary file...and the first key of this challenge. I'll run the wget command to retrieve both files:
 ![image](https://github.com/user-attachments/assets/50320f1b-6d52-44e1-a320-1fbbb204f70a)
 
