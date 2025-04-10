@@ -1,5 +1,7 @@
-This is my first official walkthrough. Sorry if anything is not thoroughly explained enough. I'll try my best to ensure that's the case.
+This is my first official walk-through on Github. Sorry if anything is not thoroughly explained enough. I'll try my best to ensure that's the case.
 
-Target IP: 10.10.137.176
+Machine Name: Mr. Robot CTF
 Link to Machine: https://tryhackme.com/room/mrrobot
+
+Skills Used: Reconnaissance, Web Exploitation, Privilege Escalation, Password Cracking
 
