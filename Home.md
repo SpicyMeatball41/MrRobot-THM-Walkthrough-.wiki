@@ -4,5 +4,5 @@ Machine Name: Mr. Robot CTF
 
 Link to Machine: https://tryhackme.com/room/mrrobot
 
-Skills Used: Reconnaissance, Web Exploitation, Privilege Escalation, Password Cracking
+Skills Used: Reconnaissance, Web Exploitation, System Hacking, Privilege Escalation, Password Cracking
 
